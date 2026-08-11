@@ -13,7 +13,10 @@ const { notFound, errorHandler } = require("./middleware/errorHandler");
 const app = express();
 
 // Middleware
-app.use(cors()); // allow requests from the frontend (different port)
+app.use(cors({
+    origin: "https://realestate-atifa.onrender.com",
+    credentials: true,
+  })); // allow requests from the frontend (different port)
 app.use(express.json()); // parse JSON body
 
 // Test route - is the server alive?
