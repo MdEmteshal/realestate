@@ -14,7 +14,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-    origin: "https://realestate-india.onrender.com",
+    origin: ["https://realestate-india.onrender.com", "http://localhost:5173"],
     credentials: true,
   })); // allow requests from the frontend (different port)
 app.use(express.json()); // parse JSON body
