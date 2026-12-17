@@ -21,7 +21,7 @@ export default function Home() {
             🏡 Brokers & buyers, in one place
           </span>
           <h1 className="max-w-3xl font-display text-4xl font-extrabold leading-tight sm:text-6xl">
-            Your <span className="text-brand-400">home</span>, your{" "}
+            MY <span className="text-brand-400">home</span>, your{" "}
             <span className="text-gold-400">land</span> —{" "}
             <br className="hidden sm:block" />
             with the right broker.
